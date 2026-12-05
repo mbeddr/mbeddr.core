@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<model ref="r:c58827da-c12d-420b-ab0d-d708985f4766(main@generator)">
+<model ref="r:c58827da-c12d-420b-ab0d-d708985f4766(com.mbeddr.mpsutil.blutil.test.waitfor.generator.template.main@generator)">
   <persistence version="9" />
   <languages>
     <use id="fd392034-7849-419d-9071-12563d152375" name="jetbrains.mps.baseLanguage.closures" version="0" />

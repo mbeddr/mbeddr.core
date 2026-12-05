@@ -90,7 +90,7 @@
           <greater-priority-mapping>
             <generator generatorUID="cfaf9842-cbb4-4f51-8e78-52b2294abfbc(com.mbeddr.mpsutil.parameterizedMenu#6447535233437923555)" />
             <external-mapping>
-              <mapping-node modelUID="r:fe0894ec-1c24-4ff3-8d21-e37cfad7c523(main@generator)" nodeID="6447535233437923556" />
+              <mapping-node modelUID="r:fe0894ec-1c24-4ff3-8d21-e37cfad7c523(com.mbeddr.mpsutil.parameterizedMenu.generator.template.main@generator)" nodeID="6447535233437923556" />
             </external-mapping>
           </greater-priority-mapping>
           <lesser-priority-mapping>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<model ref="r:fe0894ec-1c24-4ff3-8d21-e37cfad7c523(main@generator)">
+<model ref="r:fe0894ec-1c24-4ff3-8d21-e37cfad7c523(com.mbeddr.mpsutil.parameterizedMenu.generator.template.main@generator)">
   <persistence version="9" />
   <languages>
     <use id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc" version="3" />

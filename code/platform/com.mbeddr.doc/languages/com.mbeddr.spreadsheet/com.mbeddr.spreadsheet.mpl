@@ -88,7 +88,7 @@
           <greater-priority-mapping>
             <generator generatorUID="7986ede4-bb02-4e5d-8e13-03458d393ab7(com.mbeddr.spreadsheat#4354378109086982931)" />
             <external-mapping>
-              <mapping-node modelUID="r:e5112c1a-86c5-4178-8db2-7e1be9fc4f78(com.mbeddr.spreadsheat.generator.template.main@generator)" nodeID="2042272859106851326" />
+              <mapping-node modelUID="r:e5112c1a-86c5-4178-8db2-7e1be9fc4f78(com.mbeddr.spreadsheet.generator.template.main@generator)" nodeID="2042272859106851326" />
             </external-mapping>
           </greater-priority-mapping>
           <lesser-priority-mapping>
