@@ -102,11 +102,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createCustomFactory_0(final EditorContext editorContext, final SNode node) {
 
-    if (!(new Object() {
-      public boolean showWrapped() {
-        return (boolean) BinaryExpression__BehaviorDescriptor.requiresParensAroundArgument_id3_qrK00j4rM.invoke(myNode, SLinkOperations.getTarget(myNode, LINKS.left$SkXz));
-      }
-    }.showWrapped())) {
+    if (!(showWrapped_0())) {
       return EditorCell_Collection.createVertical(editorContext, node);
     }
 
@@ -161,6 +157,9 @@ import org.jetbrains.mps.openapi.language.SConcept;
       return cell;
     }).invoke();
     return editorCell;
+  }
+  private boolean showWrapped_0() {
+    return (boolean) BinaryExpression__BehaviorDescriptor.requiresParensAroundArgument_id3_qrK00j4rM.invoke(myNode, SLinkOperations.getTarget(myNode, LINKS.left$SkXz));
   }
   private EditorCell createCustomFactory_1() {
     return createCustomFactory_0(getEditorContext(), getNode());
@@ -352,11 +351,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createCustomFactory_8(final EditorContext editorContext, final SNode node) {
 
-    if (!(new Object() {
-      public boolean showWrapped() {
-        return (boolean) BinaryExpression__BehaviorDescriptor.requiresParensAroundArgument_id3_qrK00j4rM.invoke(myNode, SLinkOperations.getTarget(myNode, LINKS.left$SkXz));
-      }
-    }.showWrapped())) {
+    if (!(showWrapped_1())) {
       return EditorCell_Collection.createVertical(editorContext, node);
     }
 
@@ -411,6 +406,9 @@ import org.jetbrains.mps.openapi.language.SConcept;
       return cell;
     }).invoke();
     return editorCell;
+  }
+  private boolean showWrapped_1() {
+    return (boolean) BinaryExpression__BehaviorDescriptor.requiresParensAroundArgument_id3_qrK00j4rM.invoke(myNode, SLinkOperations.getTarget(myNode, LINKS.left$SkXz));
   }
   private EditorCell createCustomFactory_9() {
     return createCustomFactory_8(getEditorContext(), getNode());
@@ -555,11 +553,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createCustomFactory_16(final EditorContext editorContext, final SNode node) {
 
-    if (!(new Object() {
-      public boolean showWrapped() {
-        return (boolean) BinaryExpression__BehaviorDescriptor.requiresParensAroundArgument_id3_qrK00j4rM.invoke(myNode, SLinkOperations.getTarget(myNode, LINKS.right$Slc$));
-      }
-    }.showWrapped())) {
+    if (!(showWrapped_2())) {
       return EditorCell_Collection.createVertical(editorContext, node);
     }
 
@@ -614,6 +608,9 @@ import org.jetbrains.mps.openapi.language.SConcept;
       return cell;
     }).invoke();
     return editorCell;
+  }
+  private boolean showWrapped_2() {
+    return (boolean) BinaryExpression__BehaviorDescriptor.requiresParensAroundArgument_id3_qrK00j4rM.invoke(myNode, SLinkOperations.getTarget(myNode, LINKS.right$Slc$));
   }
   private EditorCell createCustomFactory_17() {
     return createCustomFactory_16(getEditorContext(), getNode());
@@ -809,11 +806,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createCustomFactory_24(final EditorContext editorContext, final SNode node) {
 
-    if (!(new Object() {
-      public boolean showWrapped() {
-        return (boolean) BinaryExpression__BehaviorDescriptor.requiresParensAroundArgument_id3_qrK00j4rM.invoke(myNode, SLinkOperations.getTarget(myNode, LINKS.right$Slc$));
-      }
-    }.showWrapped())) {
+    if (!(showWrapped_3())) {
       return EditorCell_Collection.createVertical(editorContext, node);
     }
 
@@ -868,6 +861,9 @@ import org.jetbrains.mps.openapi.language.SConcept;
       return cell;
     }).invoke();
     return editorCell;
+  }
+  private boolean showWrapped_3() {
+    return (boolean) BinaryExpression__BehaviorDescriptor.requiresParensAroundArgument_id3_qrK00j4rM.invoke(myNode, SLinkOperations.getTarget(myNode, LINKS.right$Slc$));
   }
   private EditorCell createCustomFactory_25() {
     return createCustomFactory_24(getEditorContext(), getNode());

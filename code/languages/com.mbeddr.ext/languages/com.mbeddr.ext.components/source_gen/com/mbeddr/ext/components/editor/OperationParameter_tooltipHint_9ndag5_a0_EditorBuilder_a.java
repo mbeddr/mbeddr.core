@@ -72,11 +72,7 @@ import org.jetbrains.mps.openapi.language.SProperty;
   }
   private EditorCell createCustomFactory_0(final EditorContext editorContext, final SNode node) {
 
-    if (!(new Object() {
-      public boolean showWrapped() {
-        return SLinkOperations.getTarget(myNode, LINKS.kind$ebZT) != null;
-      }
-    }.showWrapped())) {
+    if (!(showWrapped_0())) {
       return EditorCell_Collection.createVertical(editorContext, node);
     }
 
@@ -131,6 +127,9 @@ import org.jetbrains.mps.openapi.language.SProperty;
       return cell;
     }).invoke();
     return editorCell;
+  }
+  private boolean showWrapped_0() {
+    return SLinkOperations.getTarget(myNode, LINKS.kind$ebZT) != null;
   }
   private EditorCell createCustomFactory_1() {
     return createCustomFactory_0(getEditorContext(), getNode());
